@@ -5,4 +5,5 @@ Welcome to the Ottitor Samples List. Below is a collection of URLs we have teste
 4. https://medium.com/
 5. https://www.robot-soft.com/screen-ocr.html
 6. [[Simple OCR Guide: Installing and Using Tesseract In Python Code (Ubuntu)](https://www.srcmake.com/home/python-tesseract)](https://www.srcmake.com/home/python-tesseract).
+7. https://docs.juliahub.com/General/OCReract/1.3.1/
 
