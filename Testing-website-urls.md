@@ -7,4 +7,8 @@ Welcome to the Ottitor Samples List. Below is a collection of URLs we have teste
 6. [[Simple OCR Guide: Installing and Using Tesseract In Python Code (Ubuntu)](https://www.srcmake.com/home/python-tesseract)](https://www.srcmake.com/home/python-tesseract).
 7. https://docs.juliahub.com/General/OCReract/1.3.1/
 8. https://msrtc.maharashtra.gov.in/GeneralPages/HomeE.aspx
+9. https://tatt.org.tt/about-us/financial-information/revenues/
+10. https://www.pemex.com/en/Paginas/default.aspx
+11. https://www.ishares.com/us
+12. https://healthy.kaiserpermanente.org/georgia/front-door
 
