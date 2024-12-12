@@ -11,4 +11,6 @@ Welcome to the Ottitor Samples List. Below is a collection of URLs we have teste
 10. https://www.pemex.com/en/Paginas/default.aspx
 11. https://www.ishares.com/us
 12. https://healthy.kaiserpermanente.org/georgia/front-door
+13. https://calosba.ca.gov/
+14. https://cameonetwork.org/
 
