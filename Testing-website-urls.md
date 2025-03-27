@@ -1,4 +1,4 @@
-Welcome to the Ottitor Samples List. Below is a collection of URLs we have tested using the Ottitor extension.
+Others:
 1. https://www.unesco.org/en/g20
 2. https://www.prepressure.com/fonts/interesting/ocra-and-ocrb
 3. https://medium.com/@muhammadnaqeeb/dockerizing-a-node-js-and-express-js-app-9cb31cf9139e
